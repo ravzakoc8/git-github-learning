@@ -17,3 +17,8 @@ git revert + hash : örneğin son commit i revert edersek yeni bir commit eklemi
 git diff: Dosyalarında yaptığın değişiklikleri, önceki hâliyle karşılaştırarak gösterir.
 
 git diff HEAD : son commit e göre neleri değiştirdiğimi gösterir
+
+
+git diff + 1.Hash +2.Hash : iki commit arası değişiklik için bu kod kullanılır çıktı olarak iki commit arasında hangi değişiklikler yapıldığını görebiliriz 
+
+git diff master feat : yazarsak iki branch arası farklılıkları gösterir
